@@ -2,6 +2,7 @@ body{
     margin: 0;
     padding: 0;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
@@ -19,21 +20,13 @@ body{
     padding: 0;
     margin: 0;
     display: flex;
-    justify-content:space-evenly;
+    justify-content: center;
     align-items: center;
     box-shadow: 0 10px 6px -6px rgba(0, 0, 0, 0.3);
     height: 35vh;
     width: 60vw;
     margin-top: 20px;
-    font-size: 20px;
-}
-
-.info {
-    margin-right: 300px;
-}
-
-.name {
-    font-size: 40px;
+    font-size: 60px;
 }
 
 .contact > svg {
@@ -42,5 +35,23 @@ body{
 }
 
 svg:hover {
-    background-color: aquamarine;
+    background-color: black;
+    fill: white;
+}
+
+.posts {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(100px,300px));
+    grid-template-rows: repeat(4, minmax(200px, 500px));
+    width: 60vw;
+    height: 100vh;
+}
+
+.posts > div {
+    background-color: white;
+}
+
+.posts > div > img {
+    max-width: 95%;
 }
