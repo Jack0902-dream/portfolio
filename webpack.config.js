@@ -5,7 +5,7 @@ export default {
   entry: "./src/index.js",
   output: {
     module: true,
-    path: path.resolve(import.meta.dirname, "dist"),
+    path: path.resolve(import.meta.dirname, "docs"),
     clean: true,
   },
   devtool:"eval-source-map",
