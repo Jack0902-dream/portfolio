@@ -2,7 +2,7 @@ import path from "node:path";
 
 export default {
   mode: "development",
-  entry: "./src/index.html",
+  entry: "./src/index.js",
   output: {
     module: true,
     path: path.resolve(import.meta.dirname, "dist"),
